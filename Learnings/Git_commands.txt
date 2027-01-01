@@ -1,0 +1,9 @@
+git init
+git clone"git repo URL"
+git add filename or .
+git commit -m"msg"
+git push origin main //push content to git repo
+git status
+git branch new_branch_name //new branch creation
+git checkout branch_name // switching branch
+git branch -d branch_name // dlt branch
